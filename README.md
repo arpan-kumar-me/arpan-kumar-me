@@ -1,16 +1,21 @@
-## Hi there 👋
+# Arpan Kumar
 
-<!--
-**arpan-kumar-me/arpan-kumar-me** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CSAI @ IIIT Delhi**
 
-Here are some ideas to get you started:
+Exploring artificial intelligence, emerging technologies and interesting problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- Building foundations in AI and machine learning.
+- Practicing algorithms and competitive programming.
+- Exploring LLMs, AI agents and intelligent systems.
+
+### Selected work
+
+- [Aura](https://github.com/arpan-kumar-me/Aura) — Longitudinal health intelligence prototype.
+- [Machine Learning](https://github.com/arpan-kumar-me/ML) — Learning notebooks and experiments.
+- [Codeforces](https://github.com/arpan-kumar-me/Codeforces) — Competitive programming.
+
+### Writing
+
+[**untrained.**](https://arpankumar.hashnode.dev/) — Notes from an unfinished intelligence.
