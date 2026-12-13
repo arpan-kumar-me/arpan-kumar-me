@@ -1,21 +1,42 @@
+<div align="center">
+
 # Arpan Kumar
 
-**CSAI @ IIIT Delhi**
+**Computer Science & Artificial Intelligence · IIIT Delhi**
 
-Exploring artificial intelligence, emerging technologies and interesting problems.
+*Exploring intelligence, one question at a time.*
 
-### Currently
+[Writing ↗](https://arpankumar.hashnode.dev/) · [Projects ↗](https://github.com/arpan-kumar-me?tab=repositories)
 
-- Building foundations in AI and machine learning.
-- Practicing algorithms and competitive programming.
-- Exploring LLMs, AI agents and intelligent systems.
+</div>
 
-### Selected work
+---
 
-- [Aura](https://github.com/arpan-kumar-me/Aura) — Longitudinal health intelligence prototype.
-- [Machine Learning](https://github.com/arpan-kumar-me/ML) — Learning notebooks and experiments.
-- [Codeforces](https://github.com/arpan-kumar-me/Codeforces) — Competitive programming.
+### 01 / Interests
 
-### Writing
+Artificial intelligence · LLMs & agents · Intelligent systems · Algorithms
 
-[**untrained.**](https://arpankumar.hashnode.dev/) — Notes from an unfinished intelligence.
+Currently building foundations in machine learning and competitive programming, while exploring ideas at the intersection of research and technology.
+
+### 02 / Selected work
+
+| Project | Focus |
+| :--- | :--- |
+| [**Aura**](https://github.com/arpan-kumar-me/Aura) | Longitudinal health intelligence prototype |
+| [**ML**](https://github.com/arpan-kumar-me/ML) | Machine learning notebooks and experiments |
+| [**Codeforces**](https://github.com/arpan-kumar-me/Codeforces) | Algorithms and C++ problem solving |
+| [**Daily Dish Decision**](https://github.com/arpan-kumar-me/Daily-Dish-Decision) | Ingredient-based meal suggestions |
+
+### 03 / Writing
+
+[**untrained.**](https://arpankumar.hashnode.dev/)
+
+*Notes from an unfinished intelligence.*
+
+Explorations of AI, emerging technologies and questions without obvious answers.
+
+---
+
+<div align="center">
+<sub>Learning · Exploring · Building</sub>
+</div>
